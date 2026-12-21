@@ -11,7 +11,7 @@ django-extensions==3.1.5
 executing==0.8.2
 graphene==3.0
 graphene-django==3.0.0b7
-graphql-core==3.1.7
+graphql-core==3.2.12
 graphql-relay==3.1.0
 ipython==8.10.0
 jedi==0.18.1
